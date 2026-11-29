@@ -70,6 +70,9 @@ Features you haven't built yet but plan to (pull these from your
 - [ ] Improve reminder detection when tablist cannot be read
 - [ ] More Features (TBD)
 
+
+## Demo
+Video of Mod Demo: https://youtu.be/DQCybA7L62c
 ## Author
 
 Brenden Evans, https://github.com/BrendenE-NNC
