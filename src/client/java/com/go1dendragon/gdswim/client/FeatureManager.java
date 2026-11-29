@@ -8,9 +8,11 @@ import java.util.ArrayList;
 // to default.
 public class FeatureManager {
     public static final String MATRIARCH_ID = "matriarch_reminder";
+    public static final String EXPERIMENTS_ID = "experiments_reminder";
     private static final ArrayList<Feature> features = new ArrayList<>();
     static {
         features.add(new Feature(MATRIARCH_ID, "Matriarch Reminder", "Draws a reminder on screen when Matriarch is Ready", false));
+        features.add(new Feature(EXPERIMENTS_ID, "Experiments Reminder", "Draws a reminder on screen when Experiments are ready", false));
     }
 
     public static ArrayList<Feature> getFeatures() {
