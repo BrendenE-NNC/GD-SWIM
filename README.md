@@ -12,8 +12,9 @@ This mod includes feature(s?) that improve your quality of life in Skyblock, hel
 The first features introduced read the tab list in-game to determine if daily quests (Matriarch and Experimentation Table) have finished their cooldown. When the feature is enabled and the cooldown has finished, the mod displays a reminder on-screen until they complete the task.
 Features can be enabled and disabled through a settings menu accessed by typing /gd in chat.
 
-<img width="530" height="772" alt="GDSWIM Diagram" src="https://github.com/user-attachments/assets/8bad0b1d-e345-4053-a601-6e09f9a67677" />
+The MVP (Release v1.0.0) Contained the Matriarch reminder, and the Experiments Reminder was added afterwards
 
+<img width="530" height="772" alt="GD SWIM Diagram 2" src="https://github.com/user-attachments/assets/9bbc0cd3-451d-4ce7-80a5-f85fa22c4a09" />
 
 ## Tech Stack
 
@@ -40,11 +41,8 @@ If you want to build the mod instead, run ./gradlew build for macOS or Linux, an
 
 Example Pictures of Program Running:
 
-<img width="1014" height="761" alt="image" src="https://github.com/user-attachments/assets/67ec3e5b-17d8-455c-9580-401abf9652d4" />
+<img width="1020" height="764" alt="image" src="https://github.com/user-attachments/assets/648f520e-f7b8-45fb-a3b7-56e354cbad41" />
 Screenshot of GUI menu open after player runs /gd, Matriarch Feature enabled.
-
-<img width="1014" height="759" alt="image" src="https://github.com/user-attachments/assets/c7fd5a35-4010-4ced-a877-3fbe4dec8ca5" />
-Screenshot of GUI menu open after player runs /gd, Matriarch Feature disabled.
 
 <img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/7e33d5ad-3a68-42bd-ac16-37b3fd736edb" />
 Matriarch Data could not be read from tablist, so nothing is displayed.
@@ -65,6 +63,7 @@ Matriarch Data found in tablist, so the reminder is displayed
 Features you haven't built yet but plan to (pull these from your
 "Schedule" quadrant in the Eisenhower Matrix).
 
+- [x] Add Experimentation Table Reminder
 - [ ] Improve Visual Design of Overlays
 - [ ] Allow Configuration of size + position of HUD Elements
 - [ ] Give settings menu support for scrolling + multiple feature sections
